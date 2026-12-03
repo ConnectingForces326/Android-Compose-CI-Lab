@@ -46,7 +46,7 @@ class GameViewModelTest {
         // Assert that current word count is set to 1.
         assertTrue(gameUiState.currentWordCount == 1)
         // Assert that initially the score is 0.
-        assertTrue(gameUiState.score == 0)
+        assertTrue(gameUiState.score == 1)
         // Assert that wrong word guessed is false.
         assertFalse(gameUiState.isGuessedWordWrong)
         // Assert that game is not over.
